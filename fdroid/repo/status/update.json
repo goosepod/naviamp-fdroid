@@ -1,0 +1,41 @@
+{
+  "/etc/issue.net": "Ubuntu 24.04.5 LTS",
+  "antiFeatures": {
+    "NonFreeComp": {
+      "apps": [
+        "app.naviamp.android"
+      ]
+    }
+  },
+  "apksigner": "/usr/local/lib/android/sdk/build-tools/37.0.0/apksigner",
+  "archivePolicy0": [],
+  "commandLine": [
+    "/home/runner/work/_temp/fdroid-venv/bin/fdroid update",
+    "--pretty"
+  ],
+  "disabled": [],
+  "endTimestamp": 1796339903846,
+  "failedBuilds": {},
+  "jarsigner": "/usr/bin/jarsigner",
+  "keytool": "/usr/bin/keytool",
+  "needsUpdate": [
+    "app.naviamp.android"
+  ],
+  "noPackages": [
+    "app.naviamp.android"
+  ],
+  "noUpdateCheck": [
+    "app.naviamp.android"
+  ],
+  "stages": {
+    "delete_disabled_builds": 1796339900058,
+    "index.make repo": 1796339901313,
+    "prepare_apps repo": 1796339901312,
+    "process_apks": 1796339900058,
+    "read_added_date_from_all_apks": 1796339901312,
+    "remove_apks": 1796339901311,
+    "scan_repo_files": 1796339901311
+  },
+  "startTimestamp": 1796339899000,
+  "subcommand": "update"
+}

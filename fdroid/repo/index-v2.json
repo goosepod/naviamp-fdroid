@@ -1,0 +1,202 @@
+{
+  "repo": {
+    "name": {
+      "en-US": "Naviamp"
+    },
+    "description": {
+      "en-US": "Stable Android releases published by Naviamp."
+    },
+    "icon": {
+      "en-US": {
+        "name": "/icons/icon.png",
+        "sha256": "44b9695f68daab27f70b60d4e58edb0683d2e3d7531484b834757d097f90d6fb",
+        "size": 36693
+      }
+    },
+    "address": "https://goosepod.com/naviamp-fdroid/fdroid/repo",
+    "timestamp": 1796339901000,
+    "categories": {
+      "Multimedia": {
+        "name": {
+          "en-US": "Multimedia"
+        }
+      }
+    }
+  },
+  "packages": {
+    "app.naviamp.android": {
+      "metadata": {
+        "added": 1796339900000,
+        "categories": [
+          "Multimedia"
+        ],
+        "issueTracker": "https://github.com/goosepod/naviamp/issues",
+        "lastUpdated": 1796339901000,
+        "license": "GPL-3.0-only",
+        "sourceCode": "https://github.com/goosepod/naviamp",
+        "name": {
+          "en-US": "Naviamp"
+        },
+        "summary": {
+          "en-US": "Music player for your self-hosted library"
+        },
+        "description": {
+          "en-US": "Naviamp includes the proprietary BASS audio engine and its add-ons."
+        },
+        "preferredSigner": "84ce75e58fe0a75a045bbf830f16c547b92368c83fd118ca87b874d029623c43"
+      },
+      "versions": {
+        "f06f8fabf53c24c93d99de1e91be8caa25289c48469e800a1a97f079ff4ba102": {
+          "added": 1796339901000,
+          "file": {
+            "name": "/Naviamp-v2.12.2-android.apk",
+            "sha256": "f06f8fabf53c24c93d99de1e91be8caa25289c48469e800a1a97f079ff4ba102",
+            "size": 28029546
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "v2.12.2",
+            "versionCode": 67,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "84ce75e58fe0a75a045bbf830f16c547b92368c83fd118ca87b874d029623c43"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "app.naviamp.android.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          },
+          "antiFeatures": {
+            "NonFreeComp": {}
+          }
+        },
+        "16345fed0659c8f850073273dc16c16eb0d80e0bdd45f24f37959ba441cb34d9": {
+          "added": 1796339900000,
+          "file": {
+            "name": "/Naviamp-v2.12.1-android.apk",
+            "sha256": "16345fed0659c8f850073273dc16c16eb0d80e0bdd45f24f37959ba441cb34d9",
+            "size": 27988330
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "v2.12.1",
+            "versionCode": 66,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "84ce75e58fe0a75a045bbf830f16c547b92368c83fd118ca87b874d029623c43"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "app.naviamp.android.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          },
+          "antiFeatures": {
+            "NonFreeComp": {}
+          }
+        },
+        "0308b4d1e1014338984873ce79e900c1d873aa45d17a0ce2ca47b0cfab635029": {
+          "added": 1796339900000,
+          "file": {
+            "name": "/Naviamp-v2.12.0-android.apk",
+            "sha256": "0308b4d1e1014338984873ce79e900c1d873aa45d17a0ce2ca47b0cfab635029",
+            "size": 27988270
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "v2.12.0",
+            "versionCode": 65,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "84ce75e58fe0a75a045bbf830f16c547b92368c83fd118ca87b874d029623c43"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "app.naviamp.android.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          },
+          "antiFeatures": {
+            "NonFreeComp": {}
+          }
+        }
+      }
+    }
+  }
+}

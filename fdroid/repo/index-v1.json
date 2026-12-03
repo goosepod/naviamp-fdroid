@@ -1,0 +1,179 @@
+{
+  "repo": {
+    "timestamp": 1796339901000,
+    "version": 20002,
+    "name": "Naviamp",
+    "icon": "icon.png",
+    "address": "https://goosepod.com/naviamp-fdroid/fdroid/repo",
+    "description": "Stable Android releases published by Naviamp."
+  },
+  "requests": {
+    "install": [],
+    "uninstall": []
+  },
+  "apps": [
+    {
+      "allowedAPKSigningKeys": [
+        "84ce75e58fe0a75a045bbf830f16c547b92368c83fd118ca87b874d029623c43"
+      ],
+      "antiFeatures": [
+        "NonFreeComp"
+      ],
+      "categories": [
+        "Multimedia"
+      ],
+      "suggestedVersionCode": "67",
+      "description": "Naviamp includes the proprietary BASS audio engine and its add-ons.",
+      "issueTracker": "https://github.com/goosepod/naviamp/issues",
+      "license": "GPL-3.0-only",
+      "name": "Naviamp",
+      "sourceCode": "https://github.com/goosepod/naviamp",
+      "summary": "Music player for your self-hosted library",
+      "added": 1796339900000,
+      "packageName": "app.naviamp.android",
+      "lastUpdated": 1796339901000
+    }
+  ],
+  "packages": {
+    "app.naviamp.android": [
+      {
+        "added": 1796339901000,
+        "apkName": "Naviamp-v2.12.2-android.apk",
+        "hash": "f06f8fabf53c24c93d99de1e91be8caa25289c48469e800a1a97f079ff4ba102",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "app.naviamp.android",
+        "sig": "733a2e7db9aae63b40e321c6e43ad556",
+        "signer": "84ce75e58fe0a75a045bbf830f16c547b92368c83fd118ca87b874d029623c43",
+        "size": 28029546,
+        "targetSdkVersion": 36,
+        "uses-permission": [
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.ACCESS_NETWORK_STATE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+            null
+          ],
+          [
+            "android.permission.WAKE_LOCK",
+            null
+          ],
+          [
+            "app.naviamp.android.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 67,
+        "versionName": "v2.12.2"
+      },
+      {
+        "added": 1796339900000,
+        "apkName": "Naviamp-v2.12.1-android.apk",
+        "hash": "16345fed0659c8f850073273dc16c16eb0d80e0bdd45f24f37959ba441cb34d9",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "app.naviamp.android",
+        "sig": "733a2e7db9aae63b40e321c6e43ad556",
+        "signer": "84ce75e58fe0a75a045bbf830f16c547b92368c83fd118ca87b874d029623c43",
+        "size": 27988330,
+        "targetSdkVersion": 36,
+        "uses-permission": [
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.ACCESS_NETWORK_STATE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+            null
+          ],
+          [
+            "android.permission.WAKE_LOCK",
+            null
+          ],
+          [
+            "app.naviamp.android.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 66,
+        "versionName": "v2.12.1"
+      },
+      {
+        "added": 1796339900000,
+        "apkName": "Naviamp-v2.12.0-android.apk",
+        "hash": "0308b4d1e1014338984873ce79e900c1d873aa45d17a0ce2ca47b0cfab635029",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "app.naviamp.android",
+        "sig": "733a2e7db9aae63b40e321c6e43ad556",
+        "signer": "84ce75e58fe0a75a045bbf830f16c547b92368c83fd118ca87b874d029623c43",
+        "size": 27988270,
+        "targetSdkVersion": 36,
+        "uses-permission": [
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.ACCESS_NETWORK_STATE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+            null
+          ],
+          [
+            "android.permission.WAKE_LOCK",
+            null
+          ],
+          [
+            "app.naviamp.android.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 65,
+        "versionName": "v2.12.0"
+      }
+    ]
+  }
+}
