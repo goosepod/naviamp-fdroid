@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<fdroid>
+	<repo icon="icon.png" name="Naviamp" pubkey="30820515308202fda003020102020834c968c08349eb04300d06092a864886f70d01010c050030383111300f060355040a1308476f6f7365706f64312330210603550403131a4e617669616d7020462d44726f6964205265706f7369746f72793020170d3236313230333230333332325a180f32303534303432303230333332325a30383111300f060355040a1308476f6f7365706f64312330210603550403131a4e617669616d7020462d44726f6964205265706f7369746f727930820222300d06092a864886f70d01010105000382020f003082020a0282020100a70c3cd943bb6705d9471e5eee6bfa5f35de0368160093128a29456ae0a88a875efa2aa60ad6df81ec4602acf333515a0ef163ec6d539da07d11236faa1ed8ab079f30e9b2099eb5ba4cbfd1aadbc903c8e1e694e5f6c46ab59be0c7e49ba1237863ac2fa6353223a1bf95e51d841368e343256053cf248d9042a40aaa931c10e0a60909b577af25e1f8b7dacd7a6fdf629186fd46c497d03ae9dad1854d2df6f20f2c8476e437a70f1262bdbc1b01d0307782ecaf606f8ef6ff492b0bc839e850121b442d17256ea939401255dd0785bb749859eeb2ee0cfd37e6b28cc0ceb7b206a265a1d0eeab47379e2185d172f5b11d9fb253c8e190ff35eea8e5480458bde69292845866feee6078bf80bf863f116398245d02aed42a4166d372e038b8c51f6e642d4ddd1ca587a352f1e293d9e33c1c23b6d99d1ce6dcf962bb9067656ca6b4fbe69421ffdd837a9d69aadf034a3ea49157aa467502c3825ddc4130867411b1882abd7355ab61f300f205b61f69fe456f1a3f417e2daadb0e4e2a3236a27288ed01da17767105ec9e75025b76f3eb325d013c869b1ee5758914ab1bf26e3236ca8ffdc3785754844e08ae2402d3d6db3b6538b32e82cb218adcc2590e1e7bf6a42bc67b0ce0415993699b319a70676d56ddcb3c842b497388166e2a591c906c8a36d9d08dbcc0ea0aae72c1ab30900dbf1291b21e3707c64709a26f9f0203010001a321301f301d0603551d0e041604147b6577a2f6a3c54d77490689d2fc66e0ed6aada6300d06092a864886f70d01010c050003820201009813fe771c9974e310e12edfa167bb03cf80057a8097cd9eb030eab694b6301310bc1c762085a9de70f8e26299cf0f8bc56bd708aecee161a19f843d17478ebfb254d25a1303e551dd537e8cd7926e798f8d62c762b69c27d75fa0046522413c1866738f8bb69817f0e7b93d1b7938e68f3528935a5dada68f2de6b8c96f28b6af950028f990d9dc57788110b00709d4e677cfcb82dcf009ba7e7cfee667ea86793417ebdee7ea7afc3bc89dd289c11f4c74dcc6ded3c3521c27ac657e8e33c67174d964f45895153936acb683c3545cc99c32f0397815113f3e58aef15db3f3a444e7cf3b7e206552b6a8996e7ee46cf81c6a8a44c4cd0e9ca5d42158c6ded47a6e356bdc32c4479dceeafcac9c265cd0bfa45132cde2ad4864356063e3d78787cd1507f5fde3587b09a8aa66ae0b28d6974c8c0b0b75f56807e54b2501df4a3b8cdf786f8c851921030c43e3cd6aae6b97a6dd0a26af4374b584dc0a1f4bf15dab091b91ff775dc167a4350e8ede290f53daf36d3647e91a14d1451c40b324cdf3dd57ea96452f7725dfbe910f1088ecda24249f6579d72893fcaaef937c62deb98973e9ba39cf7fdcdc6d8a1dbd7c848b964f60c349fad1712e3840b6866c9a00627168eeb1329a583ccf418c85f5e401ad078ed75e696a46798b4fc9148c844524491624886d6ebe07d7078ae1e799b51c527ca089c298fc8126892110ef" timestamp="1796948185" url="https://goosepod.com/naviamp-fdroid/fdroid/repo" version="20002">
+		<description>Stable Android releases published by Naviamp.</description>
+	</repo>
+	<application id="app.naviamp.android">
+		<id>app.naviamp.android</id>
+		<added>2026-12-11</added>
+		<lastupdated>2026-12-11</lastupdated>
+		<name>Naviamp</name>
+		<summary>Music player for your self-hosted library</summary>
+		<desc>Naviamp includes the proprietary BASS audio engine and its add-ons.</desc>
+		<license>GPL-3.0-only</license>
+		<categories>Multimedia</categories>
+		<category>Multimedia</category>
+		<web></web>
+		<source>https://github.com/goosepod/naviamp</source>
+		<tracker>https://github.com/goosepod/naviamp/issues</tracker>
+		<marketversion></marketversion>
+		<marketvercode>70</marketvercode>
+		<antifeatures>NonFreeComp</antifeatures>
+		<package>
+			<version>v2.13.2</version>
+			<versioncode>70</versioncode>
+			<apkname>Naviamp-v2.13.2-android.apk</apkname>
+			<hash type="sha256">93a4a7d446d67b8e6609f747c74b24409cbb1174c09aecec11bebcd6fdb6ccc7</hash>
+			<size>29448901</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>36</targetSdkVersion>
+			<added>2026-12-11</added>
+			<sig>733a2e7db9aae63b40e321c6e43ad556</sig>
+			<permissions>ACCESS_NETWORK_STATE,CAMERA,FOREGROUND_SERVICE,FOREGROUND_SERVICE_MEDIA_PLAYBACK,INTERNET,WAKE_LOCK,app.naviamp.android.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode>
+		</package>
+		<package>
+			<version>v2.13.1</version>
+			<versioncode>69</versioncode>
+			<apkname>Naviamp-v2.13.1-android.apk</apkname>
+			<hash type="sha256">b8ddc147bcb98c1e09cfeb2bc3ac0b9fe949c4d136cf8e0a9b9a3d19aebe2ef9</hash>
+			<size>29430825</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>36</targetSdkVersion>
+			<added>2026-12-11</added>
+			<sig>733a2e7db9aae63b40e321c6e43ad556</sig>
+			<permissions>ACCESS_NETWORK_STATE,CAMERA,FOREGROUND_SERVICE,FOREGROUND_SERVICE_MEDIA_PLAYBACK,INTERNET,WAKE_LOCK,app.naviamp.android.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode>
+		</package>
+		<package>
+			<version>v2.13.0</version>
+			<versioncode>68</versioncode>
+			<apkname>Naviamp-v2.13.0-android.apk</apkname>
+			<hash type="sha256">43f24e4a2597ebb96a2ad2a7c8ea6f34cde064a51a42ca6c37d8e28df9361e1c</hash>
+			<size>29430021</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>36</targetSdkVersion>
+			<added>2026-12-11</added>
+			<sig>733a2e7db9aae63b40e321c6e43ad556</sig>
+			<permissions>ACCESS_NETWORK_STATE,CAMERA,FOREGROUND_SERVICE,FOREGROUND_SERVICE_MEDIA_PLAYBACK,INTERNET,WAKE_LOCK,app.naviamp.android.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode>
+		</package>
+	</application>
+</fdroid>
